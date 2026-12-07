@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    
+    <!-- SEO Básico -->
+    <title>Resultados Finales de Semestre Agosto - Diciembre | Mecánica del Medio Continuo</title>
+    <meta name="description" content="Resultados finales del semestre Agosto - Diciembre 2026 del curso de Mecánica del Medio Continuo." />
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+      tailwind.config = {
+        darkMode: 'class',
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: '#eff6ff',
+                100: '#dbeafe',
+                200: '#bfdbfe',
+                300: '#93c5fd',
+                400: '#60a5fa',
+                500: '#3b82f6',
+                600: '#2563eb',
+                700: '#1d4ed8',
+                800: '#1e40af',
+                900: '#1e3a8a',
+                950: '#172554',
+              },
+              accent: {
+                50: '#fdf4ff',
+                100: '#fae8ff',
+                200: '#f5d0fe',
+                300: '#f0abfc',
+                400: '#e879f9',
+                500: '#d946ef',
+                600: '#c026d3',
+                700: '#a21caf',
+                800: '#86198f',
+                900: '#701a75',
+                950: '#4a044e',
+              },
+            },
+            fontFamily: {
+              sans: ['Inter', 'system-ui', '-apple-system', 'sans-serif'],
+            },
+          },
+        },
+      }
+    </script>
+    
+    <!-- Script para tema oscuro -->
+    <script>
+      (function() {
+        const theme = localStorage.getItem('theme') || 
+          (window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+        if (theme === 'dark') {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+    
+    <style>
+      html { scroll-behavior: smooth; }
+      body {
+        font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      .page-bg-video {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        z-index: -2;
+        pointer-events: none;
+      }
+      body > header,
+      body > main,
+      body > footer {
+        position: relative;
+        z-index: 1;
+      }
+      body > header { z-index: 50; }
+    </style>
+  </head>
+  
+  <body class="min-h-screen flex flex-col antialiased text-gray-900 dark:text-gray-100 transition-colors duration-300 bg-gray-50 dark:bg-gray-950">
+
+    
+    <!-- ==================== HEADER ==================== -->
+    <header class="sticky top-0 z-50 w-full border-b border-gray-200/50 dark:border-gray-800/50 bg-white/40 dark:bg-gray-950/40 backdrop-blur-md transition-colors duration-300">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+
+          <!-- Logo -->
+          <a href="Pagina de inicio.html" class="flex items-center gap-3 group" aria-label="Ir al inicio">
+            <img src="images/tecnologico.png" alt="Tecnológico" class="h-12 w-auto object-contain">
+            <div class="flex flex-col">
+              <span class="text-lg font-bold text-gray-900 dark:text-white leading-tight">Mecánica</span>
+              <span class="text-xs text-gray-500 dark:text-gray-400 leading-tight">Medio Continuo</span>
+            </div>
+          </a>
+
+          <!-- Navegación -->
+          <nav class="hidden md:flex items-center gap-1" aria-label="Navegación principal">
+            <a href="Pagina de inicio.html" class="px-4 py-2 rounded-lg text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-900 dark:hover:text-white transition-all duration-200">Inicio</a>
+            <a href="Libros de Apoyo.html" class="px-4 py-2 rounded-lg text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-900 dark:hover:text-white transition-all duration-200">Libros de Apoyo</a>
+            <a href="Inscribir curso.html" class="px-4 py-2 rounded-lg text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-900 dark:hover:text-white transition-all duration-200">Inscribir Curso</a>
+            <a href="Contacto.html" class="px-4 py-2 rounded-lg text-sm font-medium text-gray-600 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-gray-800 hover:text-gray-900 dark:hover:text-white transition-all duration-200">Contacto</a>
+          </nav>
+
+          <!-- Theme Toggle -->
+          <button id="theme-toggle" type="button" class="p-2 rounded-lg bg-gray-100 dark:bg-gray-800 hover:bg-gray-200 dark:hover:bg-gray-700 transition-all duration-300" aria-label="Cambiar tema">
+            <svg id="sun-icon" class="w-5 h-5 text-yellow-500 hidden dark:block" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/>
+            </svg>
+            <svg id="moon-icon" class="w-5 h-5 text-gray-700 block dark:hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/>
+            </svg>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- ==================== MAIN CONTENT ==================== -->
+    <main class="flex-1 py-12">
+      <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+
+        <!-- Título de la página -->
+        <div class="text-center mb-12">
+          <h1 class="text-3xl sm:text-4xl font-bold mb-4 text-gray-900 dark:text-white">
+            Resultados Finales de Semestre Agosto - Diciembre
+          </h1>
+          <p class="text-lg max-w-2xl mx-auto text-gray-600 dark:text-gray-300">
+            Mecánica del Medio Continuo · Periodo Agosto - Diciembre 2026
+          </p>
+        </div>
+
+        <!-- Resultados por número de control -->
+        <section class="max-w-3xl mx-auto rounded-2xl border border-gray-200 dark:border-gray-800 bg-white dark:bg-gray-900 overflow-hidden" style="box-shadow: 0 0 30px rgba(59, 130, 246, 0.3), 0 0 60px rgba(59, 130, 246, 0.15);" aria-labelledby="resultados-heading">
+          <h2 id="resultados-heading" class="sr-only">Promedio final por alumno</h2>
+          <div class="overflow-x-auto">
+            <table class="w-full text-sm">
+              <thead>
+                <tr class="bg-primary-700 text-white uppercase tracking-wider text-xs">
+                  <th scope="col" class="px-4 py-3 text-center font-semibold">No.</th>
+                  <th scope="col" class="px-4 py-3 text-center font-semibold">No. de control</th>
+                  <th scope="col" class="px-4 py-3 text-left font-semibold">Nombre del alumno</th>
+                  <th scope="col" class="px-4 py-3 text-center font-semibold">Promedio final</th>
+                </tr>
+              </thead>
+              <tbody>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">1</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400383</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Chaparro Barajas Iliana Yamilet</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">85</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">2</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400491</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Contreras Meza Angel Eduardo</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-400 dark:text-gray-500">N/A</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">3</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400488</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Corrales López Cristopher Alejandro</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">70</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">4</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400445</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Diaz Avila Juan Jose</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">71</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">5</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400385</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Echaury Sánchez Myriam Denisse</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-400 dark:text-gray-500">N/A</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">6</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400343</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Garcia Delgado Carlos Ulises</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-400 dark:text-gray-500">N/A</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">7</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400329</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Gomez Lopez Ana Sofia</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">70</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">8</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">24400381</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Gonzalez Ante Isaac Marti</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-400 dark:text-gray-500">N/A</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">9</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400464</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Gonzalez Lopez Eric Noel</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">70</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">10</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400474</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">González Verdin Jenifer Joselyn</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">84</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">11</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">24400531</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Hernández Fausto Oscar Eduardo</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-400 dark:text-gray-500">N/A</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">12</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400069</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Hernández Pasten Antonio</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">75</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">13</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400379</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Ibarra Zarate Fernando</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-400 dark:text-gray-500">N/A</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">14</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400484</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Isiordia Nava Yared Aylin</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">87</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">15</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400442</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Lopez Valdivia Alexander Nazareth</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">79</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">16</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400399</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">López Venegas David</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">90</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">17</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25401165</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Luján Carrillo Miriam Gabriela</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-400 dark:text-gray-500">N/A</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">18</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400443</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Macedo Lopez Angel Francisco</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">83</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">19</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400350</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Mascorro Soria Oscar Abraham</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">90</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">20</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400427</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Medina Orozco Angel Arturo</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">92</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">21</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400428</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Muñoz Íñiguez Angel Adrian</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">85</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">22</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400337</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Pérez González Jason Rafael</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">92</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">23</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400344</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Ponce Barrios Arely Joselyn</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-400 dark:text-gray-500">N/A</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">24</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400405</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Rodriguez Meza Manuel Arturo</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">88</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">25</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">24400504</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Rodríguez Temblador Leonardo</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-400 dark:text-gray-500">N/A</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">26</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400494</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Rosales Ramírez Jennifer</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-400 dark:text-gray-500">N/A</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">27</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400486</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Saens Carbajal María Paola</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">85</td>
+              </tr>
+              <tr class="border-t border-gray-200 dark:border-gray-800 odd:bg-gray-50/60 dark:odd:bg-gray-800/30">
+                <td class="px-4 py-2.5 text-center text-gray-500 dark:text-gray-400">28</td>
+                <td class="px-4 py-2.5 text-center font-mono text-gray-800 dark:text-gray-200">25400339</td>
+                <td class="px-4 py-2.5 text-left text-gray-800 dark:text-gray-200">Sánchez Miramontes Perla Montserrat</td>
+                <td class="px-4 py-2.5 text-center font-bold text-gray-900 dark:text-white">74</td>
+              </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Enlace para volver -->
+        <div class="text-center mt-12">
+          <a href="Pagina de inicio.html" class="text-primary-600 dark:text-primary-400 hover:underline font-medium">
+            ← Volver a la página principal
+          </a>
+        </div>
+
+      </div>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="bg-gray-50/50 dark:bg-gray-900/50 border-t border-gray-200/50 dark:border-gray-800/50 backdrop-blur-sm py-6">
+      <div class="container mx-auto px-4 text-center">
+        <p class="text-sm text-gray-500 dark:text-gray-400">
+          © <span id="current-year">2026</span> Mecánica del Medio Continuo. Todos los derechos reservados.
+        </p>
+      </div>
+    </footer>
+
+    <!-- ==================== SCRIPTS ==================== -->
+    <script>
+      document.getElementById('current-year').textContent = new Date().getFullYear();
+
+      const themeToggle = document.getElementById('theme-toggle');
+      themeToggle.addEventListener('click', () => {
+        const isDark = document.documentElement.classList.contains('dark');
+        document.documentElement.classList.toggle('dark');
+        localStorage.setItem('theme', isDark ? 'light' : 'dark');
+      });
+    </script>
+  </body>
+</html>

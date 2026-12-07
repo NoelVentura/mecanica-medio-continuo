@@ -941,3 +941,37 @@ html.ct-layout { scroll-behavior: auto; }
 }
 
 .dark #mobile-menu nav a { color: #fff; border-bottom-color: #333; }
+
+
+/* Botón de resultados del semestre (debajo del carrusel de unidades) */
+.ct-products__results {
+  display: flex;
+  justify-content: center;
+  padding: 2.5rem 1rem 0;
+}
+
+.dark .ct-products__results .ct-btn--fill {
+  background: #fff;
+  color: #0a0a0a;
+}
+
+.dark .ct-products__results .ct-btn--fill:hover {
+  background: #e5e5e5;
+  color: #0a0a0a;
+}
+
+/* Resplandor azul alrededor del botón de resultados */
+.ct-products__results .ct-btn--fill {
+  box-shadow:
+    0 0 8px 1px rgba(59, 130, 246, 0.8),
+    0 0 22px 4px rgba(59, 130, 246, 0.55),
+    0 0 48px 10px rgba(37, 99, 235, 0.3);
+  transition: box-shadow 0.3s ease, background 0.25s ease;
+}
+
+.ct-products__results .ct-btn--fill:hover {
+  box-shadow:
+    0 0 12px 2px rgba(96, 165, 250, 0.95),
+    0 0 32px 7px rgba(59, 130, 246, 0.7),
+    0 0 64px 14px rgba(37, 99, 235, 0.4);
+}
